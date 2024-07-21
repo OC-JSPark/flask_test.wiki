@@ -274,6 +274,18 @@ $ pyenv versions
 - [window](https://github.com/pyenv-win/pyenv-win)
 - [choco 플랫폼](https://thekkom.tistory.com/69)
 
+### pyenv 환경변수 추가
+
+PowerShell을 열고 이하 입력
+
+```
+$ [System.Environment]::SetEnvironmentVariable('PYENV',$env:USERPROFILE + "\.pyenv\pyenv-win\","User")
+$ [System.Environment]::SetEnvironmentVariable('PYENV_ROOT',$env:USERPROFILE + "\.pyenv\pyenv-win\","User")
+$ [System.Environment]::SetEnvironmentVariable('PYENV_HOME',$env:USERPROFILE + "\.pyenv\pyenv-win\","User")
+$ [System.Environment]::SetEnvironmentVariable('path', $env:USERPROFILE + "\.pyenv\pyenv-win\bin;" + $env:USERPROFILE + "\.pyenv\pyenv-win\shims;" + [System.Environment]::GetEnvironmentVariable('path', "User"),"User")
+```
+
+
 ## Docker
 
 개발 및 프로덕션 디플로이 환경 구축
