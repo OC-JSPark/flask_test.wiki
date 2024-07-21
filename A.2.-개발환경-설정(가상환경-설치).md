@@ -270,7 +270,9 @@ $ pyenv versions
  *3.7.9 (set by /Users/jspark/.pyenv/version)
   3.8.6
 ```
+
 - [window](https://github.com/pyenv-win/pyenv-win)
+- [choco 플랫폼](https://thekkom.tistory.com/69)
 
 ## Docker
 
