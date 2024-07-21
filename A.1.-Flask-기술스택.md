@@ -1,0 +1,33 @@
+# Flask 기술스택
+```
+- Flask
+    - Application factories
+    - Application context
+    - Authentication
+    - Blueprint
+    - Configs
+    - Debugging
+    - Router
+    - Request Hooking
+    - Request context
+    - Staging
+    - Session
+    - Serving static files
+    - Template engine & rendering
+    - Test Client
+- Flask-WTF
+    - CSRF
+- Flask-restx
+    - RESTful API
+- Flask-SQLAlchemy
+    - ORM
+- Flask-Migrate
+    - Database Migration
+- Flask deployment
+    - WSGI
+    - nginx
+    - docker
+    - docker-compose
+- Flask unittest & TDD
+    - pytest
+```
